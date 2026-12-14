@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Certificate</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="hero">
+        <h1 id="hero-heading">Fill the form</h1>
+        <div id="form-container">
+
+            <form action="" id="hero-form">
+                <label for="student-name">Enter your name</label>
+                <input id="student-name" type="text">
+
+                <label for="student-class">Enter your class</label>
+                <input id="student-class" type="text">
+
+                <label for="student-roll-no">Enter your roll no.</label>
+                <input id="student-roll-no" type="number">
+
+                <label for="subject-maths">Maths mark</label>
+                <input id="subject-maths" type="number">
+
+                <label for="subject-english">English mark</label>
+                <input id="subject-english" type="number">
+
+                <label for="subject-science">Science mark</label>
+                <input id="subject-science" type="number">
+
+                <label for="subject-social">Social mark</label>
+                <input id="subject-social" type="number">
+
+                <label for="subject-malayalam">Malayalam mark</label>
+                <input id="subject-malayalam" type="number">
+
+                <button id="btn-save" type="button">save</button>
+
+            </form>
+
+        </div>
+    </div>
+
+    <div class="certificate">
+
+        <div class="content">
+
+            <div class="logo">★</div>
+            <h1 class="title">Certificate</h1>
+            <p class="subtitle">Academic Achievement</p>
+            <p class="presented">
+                This certificate is proudly presented to
+            </p>
+
+            <div class="student-info">
+
+                <table>
+                    <tr>
+                        <th>Name of Student</th>
+                        <th>Class</th>
+                        <th>Roll No.</th>
+                    </tr>
+
+                    <tr id="student-info">
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </table>
+
+            </div>
+
+            <h2 class="marks-title">Academic Performance</h2>
+
+            <table class="marks-table">
+
+                <thead>
+                    <tr>
+                        <th>Maths</th>
+                        <th>Grade</th>
+                        <th>English</th>
+                        <th>Grade</th>
+                        <th>Science</th>
+                        <th>Grade</th>
+                        <th>Social</th>
+                        <th>Grade</th>
+                        <th>Malayalam</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr id="student-academic">
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+            <div class="result">
+
+                <div class="result-box">
+                    <strong>Overall Percentage:</strong>
+                    <span id="percentage"></span>
+                </div>
+
+                <div class="result-box">
+                    <strong>Overall Grade:</strong>
+                    <span id="overall-grade"></span>
+                </div>
+
+            </div>
+
+            <div class="details">
+
+                <div class="detail">
+                    <div class="line">
+                        Date
+                    </div>
+                </div>
+
+                <div class="detail">
+
+                    <div class="seal">
+                        VERIFIED
+                    </div>
+
+                    <div class="line">
+                        School Seal
+                    </div>
+
+                </div>
+
+                <div class="detail">
+                    <div class="line">
+                        Principal Signature
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
